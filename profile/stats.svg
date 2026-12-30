@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Statistiques GitHub de Aim&#233; Lim Houn Tchen, Rank: C</title>
-        <desc id="descId">Total d&#39;&#233;toiles: 1, Total des Commits  : 142, Total des PRs: 11, Contribu&#233; &#224; (l&#39;ann&#233;e derni&#232;re): 1</desc>
+        <desc id="descId">Total d&#39;&#233;toiles: 0, Total des Commits  : 69, Total des PRs: 11, Contribu&#233; &#224; (l&#39;ann&#233;e derni&#232;re): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 234.96766744911574;
+        stroke-dashoffset: 238.58059506207428;
       }
     }
   
@@ -158,7 +158,7 @@
         x="274.01"
         y="12.5"
         data-testid="stars"
-      >1</text>
+      >0</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -173,7 +173,7 @@
         x="274.01"
         y="12.5"
         data-testid="commits"
-      >142</text>
+      >69</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
